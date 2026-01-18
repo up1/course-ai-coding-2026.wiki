@@ -44,7 +44,8 @@ Run in agent mode
 ## Custom Agent
 * https://github.com/github/awesome-copilot/tree/main/agents
 
-
+## Use MCP servers in VS Code
+* https://code.visualstudio.com/docs/copilot/customization/mcp-servers
 
 
 ## Reference websites
