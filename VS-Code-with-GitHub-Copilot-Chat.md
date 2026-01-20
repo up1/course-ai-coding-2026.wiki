@@ -1,5 +1,17 @@
 # VS Code with GitHub Copilot Chat
 
+## Custom Agent
+* Create file in `.github/agents`
+  * File `my-agent.agent.md`
+```
+---
+name: cleanup-specialist
+description: Improves maintainability and removes code duplication.
+tools: ['read', 'search', 'edit']
+---
+You are a maintainability expert. Always prioritize DRY principles and
+```
+
 ## Instruction files
 * `.github/copilot-instructions.md`
   * Automatically applies to all chat requests in the workspace
