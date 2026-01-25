@@ -88,6 +88,12 @@ Act mode
 update memory bank
 ```
 
+## 7. Working with MCP (Model Context Protocol)
+* [Awesome MCP Servers](https://mcp.so/)
+* [Context7](https://context7.com/)
+* [MCP Toolbox for Databases](https://github.com/googleapis/genai-toolbox)
+
+
 
 ## Reference websites
 * https://github.com/cline/prompts
