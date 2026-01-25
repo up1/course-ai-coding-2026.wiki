@@ -1,5 +1,9 @@
 # VS Code with GitHub Copilot Chat
 
+## Demo projects
+* [Frontend with React](https://github.com/up1/demo-ai-coding-frontend)
+* [Backend with .NET C#](https://github.com/up1/demo-ai-coding-backend)
+
 ## Custom Agent
 * Create file in `.github/agents`
   * File `my-agent.agent.md`
