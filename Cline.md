@@ -1,6 +1,6 @@
 # Working with Cline
 * [VS Code extension](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)
-* [Cline CLI][https://docs.cline.bot/cline-cli/overview]
+* [Cline CLI](https://docs.cline.bot/cline-cli/overview)
 
 ## 1. Install Cline CLI
 * Support subagent
