@@ -14,3 +14,8 @@ Config Model provider
 ```
 $$cline auth
 ```
+
+
+
+## Reference websites
+* https://github.com/cline/prompts
