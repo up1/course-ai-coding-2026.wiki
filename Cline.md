@@ -99,6 +99,21 @@ update memory bank
 Config MCP in project
 * Create file `cline_mcp_settings.json`
 
+```
+{
+    "mcpServers": {
+        "memory": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-memory"
+            ],
+            "description": "Persistent memory across sessions"
+        }
+    }
+}
+```
+
 
 
 ## Reference websites
