@@ -28,7 +28,7 @@ $$cline auth
 * [Commands](https://docs.cline.bot/features/slash-commands)
 * [Hooks](https://docs.cline.bot/features/hooks/index)
 
-## Manage rules for project
+## Create rules for project
 * create `*.md` files in folder `.clinerules/`
 
 Plan mode
@@ -39,6 +39,15 @@ Plan mode
 Act mode
 ```
 Create rest api rules file to use in workspace with cline
+```
+
+## Create workflow for project
+* Create folder `.clinerules/workflows`
+* Create file `init-dotnet-api-project.md`
+
+Use workflow command
+```
+/init-dotnet-api-project.md create Products project in folder src
 ```
 
 
