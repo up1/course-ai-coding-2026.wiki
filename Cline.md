@@ -12,7 +12,7 @@ $cline --version
 
 Config Model provider
 ```
-$$cline auth
+$cline auth
 ```
 ## Configuration Cline in VS Code
 * Model provider
@@ -49,7 +49,7 @@ Create rest api rules file to use in workspace with cline
 
 Use workflow command in Act mode
 ```
-/init-dotnet-api-project.md create Products project in folder src
+/init-dotnet-api-project.md create Orders project in folder src
 ```
 
 ### Create file `git-add-commit.md`
