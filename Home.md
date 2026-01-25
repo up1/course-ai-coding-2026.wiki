@@ -1,1 +1,7 @@
-Welcome to the course-ai-coding-2026 wiki!
+# Course :: AI coding
+
+
+## List of Workshop
+* [VS Code + GitHub Copilot Chat](GitHub Copilot Chat)
+* [VS Code + Cline](Cline)
+* [Claude Code](Claude Code)
