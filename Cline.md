@@ -90,3 +90,4 @@ update memory bank
 
 ## Reference websites
 * https://github.com/cline/prompts
+* https://github.com/up1/demo-ai-coding-cline
