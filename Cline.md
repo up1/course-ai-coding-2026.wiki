@@ -94,6 +94,7 @@ update memory bank
 * [MCP Toolbox for Databases](https://github.com/googleapis/genai-toolbox)
 * [Graphiti MCP Server](https://github.com/getzep/graphiti/blob/main/mcp_server/README.md)
 * [Knowledge Graph Memory Server](https://www.npmjs.com/package/@modelcontextprotocol/server-memory)
+* [Sequential Thinking MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)
 
 
 
