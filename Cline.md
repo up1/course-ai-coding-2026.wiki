@@ -96,6 +96,9 @@ update memory bank
 * [Knowledge Graph Memory Server](https://github.com/modelcontextprotocol/servers/blob/main/src/memory/README.md)
 * [Sequential Thinking MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)
 
+Config MCP in project
+* Create file `cline_mcp_settings.json`
+
 
 
 ## Reference websites
