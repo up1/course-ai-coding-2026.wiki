@@ -49,7 +49,7 @@ Create rest api rules file to use in workspace with cline
 
 Use workflow command in Act mode
 ```
-/init-dotnet-api-project.md create Orders project in folder src
+/init-dotnet-api-project.md create Demo project
 ```
 
 ### Create file `git-add-commit.md`
