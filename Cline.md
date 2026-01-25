@@ -74,6 +74,7 @@ Act mode
 ```
 
 ## 6. Use [memory bank](https://docs.cline.bot/prompting/cline-memory-bank)
+* Local file system
 * Create rules file `.clinerules/memory-bank.md`
 * Create folder `memory-bank`
 
