@@ -29,6 +29,7 @@ $$cline auth
 * [Hooks](https://docs.cline.bot/features/hooks/index)
 
 ## Manage rules for project
+* create `*.md` files in folder `.clinerules/`
 
 Plan mode
 ```
