@@ -43,11 +43,20 @@ Create rest api rules file to use in workspace with cline
 
 ## Create workflow for project
 * Create folder `.clinerules/workflows`
-* Create file `init-dotnet-api-project.md`
+
+
+### Create file `init-dotnet-api-project.md`
 
 Use workflow command in Act mode
 ```
 /init-dotnet-api-project.md create Products project in folder src
+```
+
+### Create file `git-add-commit.md`
+
+Use workflow command in Act mode
+```
+/git-add-commit
 ```
 
 
