@@ -90,4 +90,5 @@ update memory bank
 
 ## Reference websites
 * https://github.com/cline/prompts
-* https://github.com/up1/demo-ai-coding-cline
+* [Demo project](https://github.com/up1/demo-ai-coding-cline)
+* [Memory Bank: How to Make Cline an AI Agent That Never Forgets](https://cline.bot/blog/memory-bank-how-to-make-cline-an-ai-agent-that-never-forgets)
