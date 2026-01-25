@@ -91,6 +91,7 @@ update memory bank
 
 ## 7. Working with MCP (Model Context Protocol)
 * [Awesome MCP Servers](https://mcp.so/)
+* [Glama MCP](https://glama.ai/mcp/servers)
 * [Context7](https://context7.com/)
 * [MCP Toolbox for Databases](https://github.com/googleapis/genai-toolbox)
 * [Graphiti MCP Server](https://github.com/getzep/graphiti/blob/main/mcp_server/README.md)
