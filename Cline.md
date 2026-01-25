@@ -1,4 +1,5 @@
 # Working with Cline
+* [Demo project](https://github.com/up1/demo-ai-coding-cline)
 * [VS Code extension](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)
 * [Cline CLI](https://docs.cline.bot/cline-cli/overview)
 
@@ -118,5 +119,4 @@ Config MCP in project
 
 ## Reference websites
 * https://github.com/cline/prompts
-* [Demo project](https://github.com/up1/demo-ai-coding-cline)
 * [Memory Bank: How to Make Cline an AI Agent That Never Forgets](https://cline.bot/blog/memory-bank-how-to-make-cline-an-ai-agent-that-never-forgets)
