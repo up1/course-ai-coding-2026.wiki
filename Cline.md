@@ -2,7 +2,7 @@
 * [VS Code extension](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)
 * [Cline CLI](https://docs.cline.bot/cline-cli/overview)
 
-## Install Cline CLI
+## 1. Install Cline CLI
 * Support subagent
 * Required NodeJS 20+
 ```
@@ -14,7 +14,7 @@ Config Model provider
 ```
 $cline auth
 ```
-## Configuration Cline in VS Code
+## 2. Configuration Cline in VS Code
 * Model provider
 * Auto-approve
 * Execute safe command
@@ -22,7 +22,7 @@ $cline auth
 * Use MCPs
 * Checkpoint management
 
-## Manage Rules, Workflow, Commands and Hooks
+## 3. Manage Rules, Workflow, Commands and Hooks
 * [Rules](https://docs.cline.bot/features/cline-rules)
 * [Workflows](https://docs.cline.bot/features/slash-commands/workflows/index)
 * [Commands](https://docs.cline.bot/features/slash-commands)
@@ -41,7 +41,7 @@ Act mode
 Create rest api rules file to use in workspace with cline
 ```
 
-## Create workflow for project
+## 4. Create workflow for project
 * Create folder `.clinerules/workflows`
 
 
@@ -59,14 +59,14 @@ Use workflow command in Act mode
 /git-add-commit
 ```
 
-## Design spec of REST API
+## 5. Design spec of REST API
 
 Act mode
 ```
 @/features/create-order.md Generate rest api of create a new order
 ```
 
-## Use [memory bank](https://docs.cline.bot/prompting/cline-memory-bank)
+## 6. Use [memory bank](https://docs.cline.bot/prompting/cline-memory-bank)
 * Create rules file `.clinerules/memory-bank.md`
 * Create folder `memory-bank`
 
