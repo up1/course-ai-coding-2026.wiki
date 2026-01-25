@@ -45,14 +45,14 @@ Create rest api rules file to use in workspace with cline
 * Create folder `.clinerules/workflows`
 
 
-### Create file `init-dotnet-api-project.md`
+**Create file `init-dotnet-api-project.md`**
 
 Use workflow command in Act mode
 ```
 /init-dotnet-api-project.md create Demo project
 ```
 
-### Create file `git-add-commit.md`
+**Create file `git-add-commit.md`**
 
 Use workflow command in Act mode
 ```
@@ -64,6 +64,20 @@ Use workflow command in Act mode
 Act mode
 ```
 @/features/create-order.md Generate rest api of create a new order
+```
+
+## Use [memory bank](https://docs.cline.bot/prompting/cline-memory-bank)
+* Create rules file `.clinerules/memory-bank.md`
+* Create folder `memory-bank`
+
+Act mode
+```
+initialize memory bank
+```
+
+Act mode
+```
+update memory bank
 ```
 
 
