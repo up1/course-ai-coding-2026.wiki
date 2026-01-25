@@ -116,6 +116,9 @@ Config MCP in project
 }
 ```
 
+## 8. [Hooks](https://docs.cline.bot/features/hooks)
+* create hooks in `.clinerules/hooks`
+
 
 
 ## Reference websites
