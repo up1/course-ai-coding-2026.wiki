@@ -29,6 +29,7 @@ $cline auth
 * [Hooks](https://docs.cline.bot/features/hooks/index)
 
 ## Create rules for project
+* Project structure, Technology, Best practices
 * create `*.md` files in folder `.clinerules/`
 
 Plan mode
@@ -60,6 +61,12 @@ Use workflow command in Act mode
 ```
 
 ## 5. Design spec of REST API
+* API specification
+* Validation rules
+* Business flow/logics
+  * Sequence diagram
+* Database structure
+  * ER diagram
 
 Act mode
 ```
