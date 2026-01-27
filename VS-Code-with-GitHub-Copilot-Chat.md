@@ -56,6 +56,9 @@ Run in agent mode
 #file:git-add-commit.prompt.md
 ```
 
+## Agent Skills
+* https://docs.github.com/en/copilot/concepts/agents/about-agent-skills
+
 
 ## Custom Agent
 * https://github.com/github/awesome-copilot/tree/main/agents
