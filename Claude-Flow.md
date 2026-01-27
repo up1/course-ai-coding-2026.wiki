@@ -14,8 +14,8 @@ $npx claude-flow@alpha init --wizard
 ```
 
 ## 2. Initialize
-* Run claude-flow daemon start to start background workers
-* Run claude-flow memory init to initialize memory database
-* Run claude-flow swarm init to initialize a swarm
-* Or use claude-flow init --start-all to do all of the above
-* Review .claude/settings.json for hook configurations
+* Run `claude-flow daemon start` to start background workers
+* Run `claude-flow memory init` to initialize memory database
+* Run `claude-flow swarm init` to initialize a swarm
+* Or use `claude-flow init --start-all` to do all of the above
+* Review `.claude/settings.json` for hook configurations
