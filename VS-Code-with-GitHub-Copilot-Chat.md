@@ -4,7 +4,9 @@
 * [Frontend with React](https://github.com/up1/demo-ai-coding-frontend)
 * [Backend with .NET C#](https://github.com/up1/demo-ai-coding-backend)
 
-## Custom Agent
+## Custom Agents
+* [Custom agents in VS Code](https://code.visualstudio.com/docs/copilot/customization/custom-agents)
+* https://github.com/github/awesome-copilot/tree/main/agents
 * Create file in `.github/agents`
   * File `my-agent.agent.md`
 ```
@@ -63,10 +65,6 @@ Run in agent mode
 * Demo skill with nodejs
   * https://github.com/up1/demo-agent-skill-nodejs-20260127
 
-
-## Custom Agent
-* [Custom agents in VS Code](https://code.visualstudio.com/docs/copilot/customization/custom-agents)
-* https://github.com/github/awesome-copilot/tree/main/agents
 
 ## Use MCP servers in VS Code
 * https://code.visualstudio.com/docs/copilot/customization/mcp-servers
