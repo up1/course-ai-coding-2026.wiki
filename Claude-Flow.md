@@ -32,29 +32,14 @@ claude-flow --version
 
 
 ```
-$bunx claude-flow@alpha init
+$claude-flow init
+$claude-flow start
+$claude-flow status
+```
 
-$bunx claude-flow@alpha start
-
-Starting Claude Flow V3
-
-Swarm initialized (hierarchical-mesh)
-Health checks passed              
-
-[OK] Claude Flow V3 is running!
-
-+-------- System Status ---------+
-| Swarm ID:  swarm-1769523243991 |
-| Topology:  hierarchical-mesh   |
-| Max Agents: 15                 |
-| MCP Server: disabled           |
-| Mode:      Foreground          |
-| Health:    healthy             |
-+--------------------------------+
-
-Quick Commands:
-  - claude-flow status - View system status
-  - claude-flow agent spawn -t coder - Spawn an agent
-  - claude-flow swarm status - View swarm details
-  - claude-flow stop - Stop the system
+Create Agent
+```
+$claude-flow agent spawn --name "Senior Researcher" --type "researcher"
+$claude-flow agent spawn --name "Analyzer" --type "analyst"
+$claude-flow agent spawn --name "Coder" --type "coder"
 ```
