@@ -60,6 +60,8 @@ Run in agent mode
 * https://docs.github.com/en/copilot/concepts/agents/about-agent-skills
 * Enable Skills in VS Code 
   * Chat: Use Agent Skills
+* Demo skill with nodejs
+  * https://github.com/up1/demo-agent-skill-nodejs-20260127
 
 
 ## Custom Agent
