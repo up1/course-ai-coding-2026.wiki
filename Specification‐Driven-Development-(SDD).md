@@ -35,7 +35,10 @@ Getting started:
 * `/opsx:continue`  Create the next artifact
 * `/opsx:apply`     Implement tasks
 
-
+### 1.3 Create a first proposal with requirement
+```
+$/opsx:new
+```
 
 
 
