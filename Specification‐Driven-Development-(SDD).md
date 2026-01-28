@@ -7,6 +7,13 @@
 ## 1. Working with OpenSpec
 * [Getting start](https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md)
 
+```
+proposal ──► specs ──► design ──► tasks ──► implement
+   ▲           ▲          ▲                    │
+   └───────────┴──────────┴────────────────────┘
+            update as you learn
+```
+
 ### 1.1 Install
 ```
 $npm install -g @fission-ai/openspec@latest
