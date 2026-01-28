@@ -42,6 +42,8 @@ Getting started:
 
 ### 1.3 Create a first proposal with requirement
 ```
+$/opsx:explore
+
 $/opsx:new
 
 $/opsx:continue
@@ -56,6 +58,11 @@ Outputs
 ### 1.4 Start implementation
 ```
 $/opsx:apply
+```
+
+### 1.5 Done and next
+```
+$/opsx:archive
 ```
 
 
