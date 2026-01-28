@@ -3,6 +3,7 @@
 ## List of MCP servers
 * Sequential thinking
 * Microsoft Playwright
+* Figma MCP
 
 
 ## Config in VS Code
