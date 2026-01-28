@@ -1,3 +1,5 @@
+## Books
+* [Agentic Coding Handbook](https://tweag.github.io/agentic-coding-handbook/)
 
 ## Context engineering
 * https://github.com/coleam00/context-engineering-intro
