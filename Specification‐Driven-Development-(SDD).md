@@ -2,7 +2,9 @@
 * [GitHub Spec-Kit](https://github.com/github/spec-kit/blob/main/spec-driven.md)
 * [OpenSpec](https://github.com/Fission-AI/OpenSpec)
 * [Kiro](https://kiro.dev/)
+* [ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks)
 * [Tessl](https://docs.tessl.io/introduction-to-tessl/concepts)
+
 
 ## 1. Working with OpenSpec
 * [Getting start](https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md)
