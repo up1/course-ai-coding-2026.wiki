@@ -4,7 +4,35 @@
 * [Kiro](https://kiro.dev/)
 * [Tessl](https://docs.tessl.io/introduction-to-tessl/concepts)
 
-## Working with GitHub Spec-Kit
+## 1. Working with OpenSpec
+* [Getting start](https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md)
+
+### 1.1 Install
+```
+npm install -g @fission-ai/openspec@latest
+```
+
+### 1.2 Initial project
+* Working with GitHub Copilot
+```
+openspec init
+```
+
+Outputs
+* Prompts and Skills in `.github/`
+* Folder `openspec`
+
+Getting started:
+* `/opsx:new`       Start a new change
+* `/opsx:continue`  Create the next artifact
+* `/opsx:apply`     Implement tasks
+
+
+
+
+
+
+## 2. Working with GitHub Spec-Kit
 * Required [Python](https://www.python.org/)
 
 ### Steps
