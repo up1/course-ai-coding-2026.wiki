@@ -49,6 +49,12 @@ Outputs
 * `proposal.md`
 * `design.md`
 * `spec.md` by feature
+* `task.md`
+
+### 1.4 Start implementation
+```
+$/opsx:apply
+```
 
 
 
