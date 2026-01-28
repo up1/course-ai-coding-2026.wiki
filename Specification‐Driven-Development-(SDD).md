@@ -1,10 +1,11 @@
 # Specification-Driven Development (SDD)
-* [GitHub Apec-Kit](https://github.com/github/spec-kit/blob/main/spec-driven.md)
+* [GitHub Spec-Kit](https://github.com/github/spec-kit/blob/main/spec-driven.md)
 * [OpenSpec](https://github.com/Fission-AI/OpenSpec)
 * [Kiro](https://kiro.dev/)
 * [Tessl](https://docs.tessl.io/introduction-to-tessl/concepts)
 
 ## Working with GitHub Spec-Kit
+* Required [Python](https://www.python.org/)
 
 ### Steps
 1. Constitution
