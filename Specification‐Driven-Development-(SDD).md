@@ -9,13 +9,14 @@
 
 ### 1.1 Install
 ```
-npm install -g @fission-ai/openspec@latest
+$npm install -g @fission-ai/openspec@latest
+$openspec update
 ```
 
 ### 1.2 Initial project
 * Working with GitHub Copilot
 ```
-openspec init
+$openspec init
 ```
 
 Outputs
