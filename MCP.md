@@ -1,0 +1,33 @@
+# MCP (Model Context Protocol)
+
+## List of MCP servers
+* Sequential thinking
+* Microsoft Playwright
+
+
+## Config in VS Code
+
+File `.vscode/mcp.json`
+```
+{
+  "servers": {
+    "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    },
+    "com.figma.mcp/mcp": {
+	"type": "http",
+	"url": "https://mcp.figma.com/mcp"
+    }
+  }
+}
+```
