@@ -6,6 +6,7 @@
 
 ## 1. Working with OpenSpec
 * [Getting start](https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md)
+* [Intent-Driven with OpenSpec](https://intent-driven.dev/knowledge/openspec/)
 
 ```
 proposal ──► specs ──► design ──► tasks ──► implement
