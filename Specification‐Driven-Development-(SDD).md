@@ -41,7 +41,14 @@ Getting started:
 ### 1.3 Create a first proposal with requirement
 ```
 $/opsx:new
+
+$/opsx:continue
 ```
+
+Outputs
+* `proposal.md`
+* `design.md`
+* `spec.md` by feature
 
 
 
