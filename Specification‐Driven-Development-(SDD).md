@@ -4,10 +4,17 @@
 * [Kiro](https://kiro.dev/)
 * [Tessl](https://docs.tessl.io/introduction-to-tessl/concepts)
 
+## Working with GitHub Spec-Kit
 
+### Steps
+1. Constitution
+2. Specify
+3. Plan
+4. Tasks
 
 
 
 ## Reference websites
 * [Spec Driven Development: When Architecture Becomes Executable](https://www.infoq.com/articles/spec-driven-development/)
 * [Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)
+* [Spec-driven development with AI: Get started with a new open source toolkit](https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/)
