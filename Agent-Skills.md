@@ -7,3 +7,35 @@
 * [Awesome-copilot](https://github.com/github/awesome-copilot/tree/main/skills)
 * [Vercel Skill](https://github.com/vercel-labs/agent-skills)
 * [Elysia Skill](https://github.com/elysiajs/skills)
+
+
+## Example
+```
+
+Skill การสร้างระบบ web application
+
+
+มีขั้นตอนดังนี้
+1. ผู้ใช้งานทำการระบุ requirement ที่ต้องการไปกิบไปด้วย
+* feature name
+* description
+* workflow
+* technology stack ที่ต้องการใช้ 
+
+
+2. ทำการสร้าง project ด้วย nodejs express framework ใน folder ที่ต้องการ
+```
+npm init -y
+npm install express
+```
+
+3. สร้าง project structure ดังนี้
+```
+/my-web-app
+  /src
+    /controllers
+    /models
+    /routes
+    /views 
+````
+```
