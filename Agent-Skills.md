@@ -7,6 +7,8 @@
 * [Awesome-copilot](https://github.com/github/awesome-copilot/tree/main/skills)
 * [Vercel Skill](https://github.com/vercel-labs/agent-skills)
 * [Elysia Skill](https://github.com/elysiajs/skills)
+* [Skillsmp](https://skillsmp.com/)
+* [Awesome Agent Skills](https://agent-skills.md/)
 
 
 ## Example
