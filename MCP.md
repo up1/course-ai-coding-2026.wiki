@@ -28,7 +28,14 @@ File `.vscode/mcp.json`
     "com.figma.mcp/mcp": {
 	"type": "http",
 	"url": "https://mcp.figma.com/mcp"
-    }
+    },
+    "sqlite": {
+            "command": "uvx",
+            "args": [
+                "mcp-sqlite",
+                "/Users/somkiatpuisungnoen/data/slide/AI/demo-ai-project/my-quotation/quotations.db"
+            ]
+        }
   }
 }
 ```
