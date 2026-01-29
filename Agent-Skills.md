@@ -24,18 +24,15 @@ Skill การสร้างระบบ web application
 
 
 2. ทำการสร้าง project ด้วย nodejs express framework ใน folder ที่ต้องการ
-```
 npm init -y
 npm install express
-```
 
 3. สร้าง project structure ดังนี้
-```
+
 /my-web-app
   /src
     /controllers
     /models
     /routes
     /views 
-````
-```
+
