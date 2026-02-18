@@ -46,5 +46,19 @@ File `.vscode/mcp.json`
 * [Framelink MCP for Figma](https://github.com/GLips/Figma-Context-MCP)
 
 ```
-
+{
+	"servers": {
+		
+		"Framelink MCP for Figma": {
+			"command": "npx",
+			"args": [
+				"-y",
+				"figma-developer-mcp",
+				"--figma-api-key=YOUR-KEY",
+				"--stdio"
+			]
+		}
+	},
+	"inputs": []
+}
 ```
