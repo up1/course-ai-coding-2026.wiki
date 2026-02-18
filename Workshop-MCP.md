@@ -62,3 +62,7 @@ File `.vscode/mcp.json`
 	"inputs": []
 }
 ```
+
+### Reference websites
+* https://dev.to/atforeveryoung/figma-context-mcp-in-practice-a-new-ai-powered-experience-from-design-to-code-5hj7
+* https://uxplanet.org/figma-mcp-complete-guide-c45af0975ab8
