@@ -1,4 +1,5 @@
 # Workshop :: Custom Agents
+* https://github.com/up1/demo-fullstack-ai-coding-202601
 
 ## Simple workflow
 
