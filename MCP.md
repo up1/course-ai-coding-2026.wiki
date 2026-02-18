@@ -39,3 +39,12 @@ File `.vscode/mcp.json`
   }
 }
 ```
+
+## Working with Figma MCP
+* [Official Figma-MCP-server](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server)
+  * [Connect Figma to top MCP clients](https://www.figma.com/mcp-catalog/)
+* [Framelink MCP for Figma](https://github.com/GLips/Figma-Context-MCP)
+
+```
+
+```
