@@ -15,3 +15,8 @@ $flutter run
 
 ## 3. Sample :: figma design
 * https://www.figma.com/community/file/1300432160609727073
+
+## 4. Try by yourself
+```
+Create app with 2 screen for login workflow in file #file:login-flow.md 
+```
