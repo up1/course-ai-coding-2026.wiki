@@ -7,6 +7,9 @@
 * https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
 * https://github.com/affaan-m/everything-claude-code
 
+## Claude Code References
+* https://github.com/affaan-m/everything-claude-code
 
 ## VDO
 * [Agent Skills, Rules, Subagents: Explained!](https://www.youtube.com/watch?v=L_p5GxGSB_I)
+
