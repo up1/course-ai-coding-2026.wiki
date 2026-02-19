@@ -2,6 +2,8 @@
 
 ## Demo projects
 * [Frontend with React](https://github.com/up1/demo-ai-coding-frontend)
+* [Frontend with Web + NodeJS + Express](https://github.com/up1/demo-ai-invoice-web-20260219/)
+  * PDF invoice
 * [Backend with .NET C#](https://github.com/up1/demo-ai-coding-backend)
 
 ## Custom Agents
