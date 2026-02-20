@@ -5,3 +5,13 @@
 * [VS Code + GitHub Copilot Chat](VS-Code-with-GitHub-Copilot-Chat)
 * [VS Code + Cline](Cline)
 * [Claude Code](Claude-Code)
+
+## Coding workshop with AI Agent
+* Web
+  * https://github.com/up1/demo-ai-coding-frontend
+  * https://github.com/up1/demo-ai-invoice-web-20260219
+* Flutter
+  * https://github.com/up1/demo-ai-web-20260218
+* API
+  * https://github.com/up1/demo-ai-coding-backend
+  * https://github.com/up1/demo-ai-api-20260218
