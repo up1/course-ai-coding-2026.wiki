@@ -15,3 +15,4 @@
 * API
   * https://github.com/up1/demo-ai-coding-backend
   * https://github.com/up1/demo-ai-api-20260218
+  * https://github.com/up1/demo-ai-springboot-api-20260220
