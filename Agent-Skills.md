@@ -8,6 +8,7 @@
 * [Vercel Skill](https://github.com/vercel-labs/agent-skills)
 * [Elysia Skill](https://github.com/elysiajs/skills)
 * [Skillsmp](https://skillsmp.com/)
+* [Agent Skills for VueUse](https://github.com/vueuse/skills)
 * [Awesome Agent Skills](https://agent-skills.md/)
 
 
