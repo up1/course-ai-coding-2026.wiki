@@ -1,5 +1,8 @@
 # Course :: AI coding
 
+## Templates project
+* [Production-grade engineering skills for AI coding agents](https://github.com/addyosmani/agent-skills)
+* [The agent harness performance optimization system](https://github.com/affaan-m/everything-claude-code)
 
 ## List of Workshop
 * [VS Code + GitHub Copilot Chat](VS-Code-with-GitHub-Copilot-Chat)
