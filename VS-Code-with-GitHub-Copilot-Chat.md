@@ -5,6 +5,8 @@
 * [Frontend with Web + NodeJS + Express](https://github.com/up1/demo-ai-invoice-web-20260219/)
   * PDF invoice
 * [Backend with .NET C#](https://github.com/up1/demo-ai-coding-backend)
+* [Reporting](https://github.com/up1/demo-report-fullstack-202603)
+* [Full stack](https://github.com/up1/workshop-fullstack-react-nestjs-postgresql)
 
 ## Custom Agents
 * [Custom agents in VS Code](https://code.visualstudio.com/docs/copilot/customization/custom-agents)
