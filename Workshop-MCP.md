@@ -1,5 +1,9 @@
 # MCP (Model Context Protocol)
 
+## MCP Workshop
+* [NodeJS](https://github.com/up1/demo-mcp-server-nodejs)
+  * FastMCP
+
 ## List of MCP servers
 * Sequential thinking
 * Microsoft Playwright
