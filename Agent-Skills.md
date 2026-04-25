@@ -10,6 +10,7 @@
 * [Skillsmp](https://skillsmp.com/)
 * [Agent Skills for VueUse](https://github.com/vueuse/skills)
 * [Awesome Agent Skills](https://agent-skills.md/)
+* https://github.com/VoltAgent/awesome-agent-skills
 
 
 ## Example
