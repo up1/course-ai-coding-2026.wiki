@@ -1,4 +1,4 @@
-# Specification-Driven Development (SDD)
+# Spec-Driven Development (SDD)
 * [GitHub Spec-Kit](https://github.com/github/spec-kit/blob/main/spec-driven.md)
 * [OpenSpec](https://github.com/Fission-AI/OpenSpec)
 * [Kiro](https://kiro.dev/)
