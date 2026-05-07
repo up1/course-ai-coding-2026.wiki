@@ -8,7 +8,6 @@
 * [The agent harness performance optimization system](https://github.com/affaan-m/everything-claude-code)
 
 ## List of Workshop
-* [Flutter + NodeJS](https://github.com/up1/demo-sharing-ai-agent-202605)
 * [VS Code + GitHub Copilot Chat](VS-Code-with-GitHub-Copilot-Chat)
 * [VS Code + Cline](Cline)
 * [Claude Code](Claude-Code)
@@ -19,6 +18,7 @@
   * https://github.com/up1/demo-ai-invoice-web-20260219
 * Flutter
   * https://github.com/up1/demo-ai-web-20260218
+  * [Flutter + NodeJS](https://github.com/up1/demo-sharing-ai-agent-202605)
 * API
   * https://github.com/up1/demo-ai-coding-backend
   * https://github.com/up1/demo-ai-api-20260218
