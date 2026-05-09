@@ -11,6 +11,7 @@
 * [Agent Skills for VueUse](https://github.com/vueuse/skills)
 * [Awesome Agent Skills](https://agent-skills.md/)
 * https://github.com/VoltAgent/awesome-agent-skills
+* [Production-grade engineering skills for AI coding agents](https://github.com/addyosmani/agent-skills)
 
 
 ## Example
