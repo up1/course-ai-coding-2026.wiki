@@ -3,3 +3,7 @@
 * https://github.com/VoltAgent/awesome-design-md
 * https://neuform.ai/
 * https://styles.refero.design/
+* https://github.com/nexu-io/open-design
+* https://stitch.withgoogle.com/
+* https://www.pencil.dev/
+* https://www.figma.com/mcp-catalog/
