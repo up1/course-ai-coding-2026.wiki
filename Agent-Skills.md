@@ -13,6 +13,7 @@
 * https://github.com/VoltAgent/awesome-agent-skills
 * [Production-grade engineering skills for AI coding agents](https://github.com/addyosmani/agent-skills)
 * [Everything-claude-code](https://github.com/affaan-m/everything-claude-code)
+* [LLM-wiki](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/llm-wiki)
 
 
 ## Example
