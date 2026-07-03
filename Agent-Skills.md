@@ -16,6 +16,7 @@
 * [LLM-wiki](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/llm-wiki)
 * [Skills for Real Engineers](https://github.com/mattpocock/skills)
 * [Modern Go Guidelines](https://github.com/JetBrains/go-modern-guidelines)
+* [Compound Engineering](https://every.to/guides/compound-engineering)
 
 
 ## Example
