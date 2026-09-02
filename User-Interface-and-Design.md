@@ -15,3 +15,4 @@
 ## Tools and MCP
 * [Google :: Build with Modern Web Guidance](https://developer.chrome.com/docs/modern-web-guidance)
 * [Chrome DevTools for agents](https://developer.chrome.com/docs/devtools/agents)
+* [Checklist Design](https://www.checklist.design/)
