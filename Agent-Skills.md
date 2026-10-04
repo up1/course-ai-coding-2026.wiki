@@ -2,6 +2,8 @@
 
 
 ## Recommended Agent Skills
+* [pstack](https://github.com/backnotprop/pstack/)
+  * Skills and principles for rigorous AI-assisted engineering
 * [Build your Skills](https://manus.im/features/agent-skills)
 * [Claude Skills](https://github.com/anthropics/skills/tree/main/skills)
 * [Awesome-copilot](https://github.com/github/awesome-copilot/tree/main/skills)
