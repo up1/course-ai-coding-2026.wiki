@@ -4,10 +4,23 @@
 * [NodeJS](https://github.com/up1/demo-mcp-server-nodejs)
   * FastMCP
 
+## Configurations in AI Agent
+
+Tool | Config File Location | Root Key / Format | CLI Setup Command
+-- | -- | -- | --
+Antigravity (agy) | ~/.gemini/config/mcp_config.json (or .agents/mcp_config.json) | "mcpServers" (JSON) | agy mcp add <name> ...
+Codex | ~/.codex/config.toml | [mcp_servers.<name>] (TOML) | codex mcp add <name> ...
+Cursor | ~/.cursor/mcp.json (or .cursor/mcp.json) | "mcpServers" (JSON) | UI Settings / One-click
+Copilot Chat | .vscode/mcp.json (or VS Code settings.json) | "servers" (JSON) | VS Code Command Palette
+Claude Code | ~/.claude.json (or .mcp.json) | "mcpServers" (JSON) | claude mcp add <name> ...
+
+
+
 ## List of MCP servers
-* Sequential thinking
+* Draw.io mcp
 * Microsoft Playwright
 * Figma MCP
+* Sequential thinking
 
 
 ## Config in VS Code
