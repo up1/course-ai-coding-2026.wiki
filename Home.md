@@ -16,7 +16,9 @@
 * Web
   * https://github.com/up1/demo-ai-coding-frontend
   * https://github.com/up1/demo-ai-invoice-web-20260219
+  * https://github.com/up1/demo-20261208
 * Flutter
+  * https://github.com/up1/demo-flutter-mobile-testing
   * https://github.com/up1/demo-ai-web-20260218
   * [Flutter + NodeJS](https://github.com/up1/demo-sharing-ai-agent-202605)
 * API
